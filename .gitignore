@@ -1,0 +1,9 @@
+.env
+# The compiled binary at the repo root (make build -> go build -o server).
+# Anchored with a leading slash so it does NOT also match the cmd/server/
+# directory, which would silently keep main.go out of version control.
+/server
+frontend/build
+frontend/node_modules
+frontend/.svelte-kit
+docs/
